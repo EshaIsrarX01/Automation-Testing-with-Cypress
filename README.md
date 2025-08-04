@@ -149,7 +149,7 @@ If you'd like to improve test cases or add new scenarios, feel free to fork the 
 🔗 GitHub: [@EshaIsrarX01](https://github.com/EshaIsrarX01)
 
 
-## ⭐ Show Some Love
+## ⭐ Show Some Support
 
 If this project helped you, please **star ⭐ the repository** to support the work!
 
